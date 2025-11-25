@@ -1,0 +1,15 @@
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
+MODEL = "gpt-4o"
+MAX_ITERATIONS = 25
+MAX_HISTORY_MESSAGES = 14
+VIEWPORT_WIDTH = 1280
+VIEWPORT_HEIGHT = 800
+SLOW_MO = 200
+
+PAGE_CONTENT_LIMIT = 1500
+MAX_ELEMENTS = 30
